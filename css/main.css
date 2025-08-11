@@ -255,7 +255,7 @@ justify-content: space-between;
 
 @media (max-width: 480px) {
   #slider-container {
-    height: 75vh; /* Maintain 75% for smaller phones too */
+    height: 16vh; /* Maintain 75% for smaller phones too */
   }
   .heading-container h1 {
     font-size: clamp(45px, 15vw, 70px);
@@ -369,4 +369,5 @@ justify-content: space-between;
   .primary-btn{
     padding: 5px 10px;
   }
+
 }
